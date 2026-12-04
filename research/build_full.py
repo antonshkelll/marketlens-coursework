@@ -62,6 +62,8 @@ import sys
 sys.path.insert(0,str(BASE))
 from normalize_fonts import normalize
 from fill_toc import fill
+from supervisor_revision import revise
+revise(BASE/'Шкель_Антон_Курсовая_полная.docx')
 fill(BASE/'Шкель_Антон_Курсовая_полная.docx')
 normalize(BASE/'Шкель_Антон_Курсовая_полная.docx')
 t=(PRIOR/'render_pdf.py').read_text(encoding='utf-8').replace("out=base.parent/'Курсовая_Шкель_Антон'","out=base")
