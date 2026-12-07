@@ -1,0 +1,25 @@
+{
+  "eligible": 31,
+  "hits": {
+    "popularity": [
+      {
+        "history_purchases": 0,
+        "target_count": 3,
+        "items": [
+          213834
+        ]
+      }
+    ],
+    "cooccurrence": [
+      {
+        "history_purchases": 0,
+        "target_count": 3,
+        "items": [
+          213834
+        ]
+      }
+    ]
+  },
+  "same_hit_users": true,
+  "cold_in_test": 15
+}
